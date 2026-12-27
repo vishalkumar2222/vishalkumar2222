@@ -1,4 +1,4 @@
-🚀 Software Developer | C++ | Qt | Rust | Android | CFD
+🚀 Software Developer | C++ | Qt | OpenGL | VTK | Android | CFD
 
 I build high-performance simulation tools for the automotive industry, focusing on CFD pre/post-processing and report automation. Experienced in GPU rendering, modern C++ (with Qt & VTK), and cross-platform UI development. Also exploring Kotlin Multiplatform and Jetpack Compose for Android apps.
 
